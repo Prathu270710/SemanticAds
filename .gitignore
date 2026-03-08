@@ -3,17 +3,42 @@ venv/
 .venv/
 env/
 
-# Node modules
-node_modules/
-
 # Python cache
 __pycache__/
 *.pyc
 *.pyo
+*.pyd
+
+# Node modules
+node_modules/
+
+# Large data files
+src/backend/data/amazon_raw/Amazon-Products.csv
+src/backend/data/
+*.csv
+*.json.gz
+*.zip
+*.tar.gz
 
 # Environment variables
 .env
+.env.local
+.env.development
+.env.production
 
 # OS files
 .DS_Store
 Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+npm-debug.log*
