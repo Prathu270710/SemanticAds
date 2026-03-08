@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 Best Places to Visit in Paris — Travel Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Source Serif 4', Georgia, serif; background: #FAFAF8; color: #1a1a1a; }
+
+    /* HEADER */
+    .site-header {
+      background: #1a1a2e;
+      color: white;
+      padding: 14px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .site-header .logo { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; }
+    .site-header nav a { color: #aaa; text-decoration: none; margin-left: 24px; font-size: 14px; }
+
+    /* TOP BANNER AD */
+    #banner-ad {
+      background: linear-gradient(135deg, #1a1a2e, #16213e);
+      padding: 0 40px;
+      min-height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      overflow: hidden;
+      position: relative;
+    }
+    #banner-ad .banner-label {
+      position: absolute;
+      top: 6px;
+      left: 12px;
+      font-size: 10px;
+      color: #555;
+      font-family: monospace;
+      letter-spacing: 0.05em;
+    }
+    #banner-ad .banner-ad-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 10px 16px;
+      text-decoration: none;
+      color: white;
+      transition: all 0.2s;
+      min-width: 200px;
+    }
+    #banner-ad .banner-ad-item:hover {
+      background: rgba(255,255,255,0.1);
+      transform: translateY(-1px);
+    }
+    #banner-ad .banner-ad-item img {
+      width: 50px;
+      height: 40px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    #banner-ad .banner-ad-item .ad-title { font-size: 13px; font-weight: 600; margin-bottom: 3px; font-family: sans-serif; }
+    #banner-ad .banner-ad-item .ad-price { font-size: 12px; color: #60A5FA; font-family: monospace; }
+    #banner-ad .banner-ad-item .ad-score { font-size: 10px; color: #34D399; margin-left: auto; font-family: monospace; }
+
+    /* LAYOUT */
+    .layout {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 32px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 24px;
+    }
+
+    /* ARTICLE */
+    .article-header { margin-bottom: 32px; }
+    .article-category {
+      display: inline-block;
+      background: #e8f0fe;
+      color: #1a73e8;
+      padding: 4px 12px;
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      font-family: sans-serif;
+    }
+    .article-header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 42px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      color: #111;
+    }
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 13px;
+      color: #666;
+      font-family: sans-serif;
+      margin-bottom: 24px;
+    }
+    .article-meta .dot { color: #ccc; }
+    .hero-image {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 32px;
+    }
+    .article-body p {
+      font-size: 18px;
+      line-height: 1.8;
+      margin-bottom: 24px;
+      color: #333;
+    }
+    .article-body h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      margin: 40px 0 16px;
+      color: #111;
+    }
+    .article-body h3 {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 28px 0 12px;
+      color: #222;
+    }
+
+    /* INLINE AD (between paragraphs) */
+    .inline-ad-block {
+      background: #f8f9ff;
+      border: 1px solid #e0e7ff;
+      border-left: 4px solid #4F46E5;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 32px 0;
+      font-family: sans-serif;
+    }
+    .inline-ad-block .ad-tag {
+      font-size: 10px;
+      color: #999;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .inline-ad-cards {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .inline-ad-card {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 10px 14px;
+      flex: 1;
+      min-width: 200px;
+      text-decoration: none;
+      color: #111;
+      transition: box-shadow 0.2s;
+    }
+    .inline-ad-card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+    .inline-ad-card img { width: 48px; height: 40px; object-fit: cover; border-radius: 6px; }
+    .inline-ad-card .info .title { font-size: 13px; font-weight: 600; margin-bottom: 2px; }
+    .inline-ad-card .info .price { font-size: 12px; color: #4F46E5; }
+    .inline-ad-card .info .score { font-size: 10px; color: #10B981; margin-top: 2px; }
+
+    /* SIDEBAR */
+    .sidebar { position: relative; }
+    .sidebar-sticky {
+      position: sticky;
+      top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .sidebar-ad-widget {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      overflow: hidden;
+      font-family: sans-serif;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .sidebar-widget-header {
+      background: #f9fafb;
+      padding: 10px 16px;
+      font-size: 11px;
+      color: #9CA3AF;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-bottom: 1px solid #f3f4f6;
+    }
+    .sidebar-ad-item {
+      display: flex;
+      gap: 12px;
+      padding: 12px 16px;
+      border-bottom: 1px solid #f3f4f6;
+      text-decoration: none;
+      color: #111;
+      transition: background 0.15s;
+    }
+    .sidebar-ad-item:hover { background: #f9fafb; }
+    .sidebar-ad-item:last-child { border-bottom: none; }
+    .sidebar-ad-item img { width: 56px; height: 50px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+    .sidebar-ad-item .info .title { font-size: 13px; font-weight: 600; line-height: 1.3; margin-bottom: 4px; }
+    .sidebar-ad-item .info .price { font-size: 12px; color: #4F46E5; font-weight: 600; }
+    .sidebar-ad-item .info .match { font-size: 10px; color: #10B981; margin-top: 2px; }
+    .sidebar-ad-item .cta-btn {
+      margin-top: 6px;
+      display: inline-block;
+      background: #4F46E5;
+      color: white;
+      font-size: 10px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    /* LOADING STATE */
+    .ad-loading {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 16px;
+      color: #9CA3AF;
+      font-size: 13px;
+      font-family: sans-serif;
+    }
+    .spinner {
+      width: 16px;
+      height: 16px;
+      border: 2px solid #e5e7eb;
+      border-top-color: #4F46E5;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ANALYSIS BOX */
+    #analysis-box {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #111827;
+      color: white;
+      border-radius: 12px;
+      padding: 16px 20px;
+      font-family: monospace;
+      font-size: 12px;
+      max-width: 320px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+      z-index: 1000;
+      border: 1px solid #374151;
+      line-height: 1.8;
+    }
+    #analysis-box .box-title { color: #60A5FA; font-weight: 700; margin-bottom: 8px; font-size: 13px; }
+    #analysis-box .keyword { display: inline-block; background: rgba(16,185,129,0.15); color: #34D399; border: 1px solid rgba(16,185,129,0.3); padding: 2px 8px; border-radius: 100px; margin: 2px; font-size: 11px; }
+    #analysis-box .stat { color: #9CA3AF; }
+    #analysis-box .stat span { color: #F9FAFB; }
+    #analysis-box .close-btn { position: absolute; top: 10px; right: 12px; cursor: pointer; color: #6B7280; font-size: 16px; background: none; border: none; color: #9CA3AF; }
+
+    @media (max-width: 768px) {
+      .layout { grid-template-columns: 1fr; }
+      .article-header h1 { font-size: 28px; }
+      #banner-ad { flex-direction: column; padding: 16px; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- SITE HEADER -->
+<header class="site-header">
+  <div class="logo">🌍 WanderLust Blog</div>
+  <nav>
+    <a href="#">Destinations</a>
+    <a href="#">Travel Tips</a>
+    <a href="#">Hotels</a>
+    <a href="#">About</a>
+  </nav>
+</header>
+
+<!-- TOP BANNER AD (filled by JS) -->
+<div id="banner-ad">
+  <span class="banner-label">ADVERTISEMENT — SemanticAds Contextual Engine</span>
+  <div class="ad-loading"><div class="spinner"></div> Loading contextual ads...</div>
+</div>
+
+<!-- MAIN LAYOUT -->
+<div class="layout">
+
+  <!-- ARTICLE -->
+  <main>
+    <div class="article-header">
+      <span class="article-category">✈️ Travel Guide</span>
+      <h1>10 Best Places to Visit in Paris: The Ultimate Guide</h1>
+      <div class="article-meta">
+        <span>By Sophie Laurent</span>
+        <span class="dot">·</span>
+        <span>June 12, 2024</span>
+        <span class="dot">·</span>
+        <span>8 min read</span>
+      </div>
+    </div>
+
+    <img class="hero-image"
+      src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=900&h=400&fit=crop"
+      alt="Paris Eiffel Tower" />
+
+    <div class="article-body" id="article-body">
+
+      <p>Paris, the City of Light, remains one of the world's most visited destinations, drawing millions of tourists each year with its stunning architecture, world-class cuisine, and unparalleled cultural experiences. Whether you're planning your first trip or returning for another adventure, Paris never fails to enchant.</p>
+
+      <p>From the iconic Eiffel Tower to the romantic Seine River cruises, the French capital offers an incredible range of experiences. In this comprehensive travel guide, we'll take you through the ten best places to visit in Paris, including must-see museums, beautiful parks, and hidden local gems that will make your trip truly unforgettable.</p>
+
+      <h2>1. The Eiffel Tower</h2>
+      <p>No visit to Paris is complete without seeing the Eiffel Tower. This iron lattice masterpiece, built in 1889, stands 330 meters tall and offers breathtaking views of the city from its three observation decks. Book your tickets online in advance to avoid long queues, and consider visiting at sunset for a magical golden hour experience. The tower also sparkles with thousands of lights every hour after dark.</p>
+
+      <p>Nearby, you'll find the Champ de Mars gardens — perfect for a picnic with French wine, cheese, and baguettes while gazing up at the tower. Many hotels near the Eiffel Tower offer stunning views directly from the room windows, making them highly sought after by travelers visiting Paris.</p>
+
+      <!-- INLINE AD 1 — inserted by JS after 2nd section -->
+      <div id="inline-ad-1" class="inline-ad-block">
+        <div class="ad-tag">Sponsored · SemanticAds Contextual Match</div>
+        <div class="inline-ad-cards ad-loading"><div class="spinner"></div> Finding relevant products...</div>
+      </div>
+
+      <h2>2. The Louvre Museum</h2>
+      <p>The Louvre is the world's largest and most-visited art museum, home to over 38,000 works of art including the Mona Lisa and the Venus de Milo. Plan to spend at least half a day exploring its vast galleries. The iconic glass pyramid entrance is itself a work of art worth photographing.</p>
+
+      <p>For art lovers and history enthusiasts, the Louvre is an absolute must. Purchase skip-the-line tickets and download the museum's official app to navigate the enormous complex. The surrounding Tuileries Garden is perfect for a leisurely stroll after your museum visit, with views toward the Place de la Concorde and the Champs-Élysées.</p>
+
+      <h2>3. Seine River Cruises</h2>
+      <p>One of the best ways to experience Paris is from the water. Seine River cruises depart regularly from multiple points along the riverbank and offer stunning views of the city's most famous landmarks including Notre-Dame Cathedral, the Musée d'Orsay, and the Pont Alexandre III — often considered the most beautiful bridge in Paris.</p>
+
+      <p>Evening dinner cruises combine fine French cuisine with panoramic city views as Paris lights up at night. Many travel packages include Seine River cruise tickets along with hop-on hop-off bus tours, giving you maximum flexibility to explore at your own pace. Book your cruise tickets and accommodation packages early, especially during peak summer travel season.</p>
+
+      <!-- INLINE AD 2 — inserted by JS mid-article -->
+      <div id="inline-ad-2" class="inline-ad-block">
+        <div class="ad-tag">Sponsored · SemanticAds Contextual Match</div>
+        <div class="inline-ad-cards ad-loading"><div class="spinner"></div> Finding relevant products...</div>
+      </div>
+
+      <h2>4. Montmartre & Sacré-Cœur</h2>
+      <p>The bohemian hilltop neighborhood of Montmartre is home to the stunning white-domed Sacré-Cœur Basilica. Wander through cobblestone streets, watch artists at work in the Place du Tertre, and enjoy panoramic views of Paris from the steps of the basilica. The neighborhood has a unique village atmosphere unlike anywhere else in the city.</p>
+
+      <h2>5. Palace of Versailles</h2>
+      <p>A short train ride from central Paris takes you to the magnificent Palace of Versailles, the former royal residence of King Louis XIV. The Hall of Mirrors, the royal apartments, and the meticulously manicured gardens are extraordinary. Plan a full day for this UNESCO World Heritage site and consider staying in nearby Versailles town to avoid the rush-hour crowds heading back to Paris in the evening.</p>
+
+      <h2>Planning Your Paris Trip</h2>
+      <p>The best time to visit Paris is during spring (April-June) or fall (September-October) when the weather is pleasant and crowds are more manageable than summer peak season. Paris has excellent public transport with the Metro connecting all major attractions quickly and affordably.</p>
+
+      <p>For accommodation, hotels near the Eiffel Tower, Champs-Élysées, or Marais neighborhood put you within easy reach of the top sights. Book flights to Charles de Gaulle or Orly airport well in advance for the best deals, especially during French school holidays. Many airlines offer direct flights to Paris from major international hubs.</p>
+
+      <p>Travel insurance is strongly recommended for international trips to France. Pack comfortable walking shoes as Paris is a very walkable city — you'll easily log 15,000+ steps per day exploring the arrondissements. A good travel backpack and luggage set makes navigating airports and hotels much easier.</p>
+
+    </div>
+  </main>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-sticky">
+      <div class="sidebar-ad-widget">
+        <div class="sidebar-widget-header">Sponsored — Contextual Picks</div>
+        <div id="sidebar-ads">
+          <div class="ad-loading"><div class="spinner"></div> Loading ads...</div>
+        </div>
+      </div>
+
+      <div class="sidebar-ad-widget" id="sidebar-ad-2-widget" style="display:none">
+        <div class="sidebar-widget-header">You Might Also Like</div>
+        <div id="sidebar-ads-2"></div>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<!-- ANALYSIS BOX (bottom right) -->
+<div id="analysis-box">
+  <button class="close-btn" onclick="document.getElementById('analysis-box').style.display='none'">✕</button>
+  <div class="box-title">⚡ SemanticAds — Live Analysis</div>
+  <div id="analysis-content">Analyzing page content...</div>
+</div>
+
+<script>
+// ─── SemanticAds Contextual Engine ────────────────────────────────────────────
+// This script simulates how a real contextual ad script works.
+// In production, this would be a single <script> tag injected by the ad network.
+
+const API_BASE = 'http://localhost:8000'
+
+// Read the article text from the page
+function extractPageText() {
+  const article = document.getElementById('article-body')
+  const header = document.querySelector('.article-header h1')
+  const text = (header?.innerText || '') + ' ' + (article?.innerText || '')
+  return text.replace(/\s+/g, ' ').trim().slice(0, 3000)
+}
+
+// Format price in INR
+function formatPrice(price) {
+  return '₹' + price.toLocaleString('en-IN')
+}
+
+// Render banner ads
+function renderBanner(ads) {
+  const banner = document.getElementById('banner-ad')
+  const topAds = ads.slice(0, 3)
+  banner.innerHTML = `
+    <span class="banner-label">ADVERTISEMENT — SemanticAds Contextual Engine</span>
+    ${topAds.map(ad => `
+      <a href="#" class="banner-ad-item">
+        <img src="${ad.image}" alt="${ad.title}" onerror="this.src='https://via.placeholder.com/50x40/1a1a2e/60A5FA?text=AD'">
+        <div>
+          <div class="ad-title">${ad.title.slice(0, 35)}...</div>
+          <div class="ad-price">${formatPrice(ad.price)}</div>
+        </div>
+        <div class="ad-score">${ad.relevance_score}% match</div>
+      </a>
+    `).join('')}
+  `
+}
+
+// Render sidebar ads
+function renderSidebar(ads) {
+  const sidebar = document.getElementById('sidebar-ads')
+  const firstBatch = ads.slice(0, 4)
+  sidebar.innerHTML = firstBatch.map(ad => `
+    <a href="#" class="sidebar-ad-item">
+      <img src="${ad.image}" alt="${ad.title}" onerror="this.src='https://via.placeholder.com/56x50/f3f4f6/4F46E5?text=AD'">
+      <div class="info">
+        <div class="title">${ad.title.slice(0, 40)}...</div>
+        <div class="price">${formatPrice(ad.price)} · ★${ad.rating}</div>
+        <div class="match">✓ ${ad.relevance_score}% contextual match</div>
+        <span class="cta-btn">${ad.cta}</span>
+      </div>
+    </a>
+  `).join('')
+
+  // Second sidebar widget
+  const secondBatch = ads.slice(4, 7)
+  if (secondBatch.length > 0) {
+    const widget2 = document.getElementById('sidebar-ad-2-widget')
+    const sidebar2 = document.getElementById('sidebar-ads-2')
+    widget2.style.display = 'block'
+    sidebar2.innerHTML = secondBatch.map(ad => `
+      <a href="#" class="sidebar-ad-item">
+        <img src="${ad.image}" alt="${ad.title}" onerror="this.src='https://via.placeholder.com/56x50/f3f4f6/4F46E5?text=AD'">
+        <div class="info">
+          <div class="title">${ad.title.slice(0, 40)}...</div>
+          <div class="price">${formatPrice(ad.price)}</div>
+          <div class="match">${ad.category}</div>
+          <span class="cta-btn">${ad.cta}</span>
+        </div>
+      </a>
+    `).join('')
+  }
+}
+
+// Render inline ads (between paragraphs)
+function renderInlineAds(ads, elementId, startIdx, count) {
+  const el = document.getElementById(elementId)
+  if (!el) return
+  const batch = ads.slice(startIdx, startIdx + count)
+  el.querySelector('.inline-ad-cards').innerHTML = batch.map(ad => `
+    <a href="#" class="inline-ad-card">
+      <img src="${ad.image}" alt="${ad.title}" onerror="this.src='https://via.placeholder.com/48x40/f3f4f6/4F46E5?text=AD'">
+      <div class="info">
+        <div class="title">${ad.title.slice(0, 45)}...</div>
+        <div class="price">${formatPrice(ad.price)} · ★${ad.rating}</div>
+        <div class="score">⚡ ${ad.relevance_score}% semantic match</div>
+      </div>
+    </a>
+  `).join('')
+}
+
+// Update the analysis box
+function renderAnalysisBox(data) {
+  const box = document.getElementById('analysis-content')
+  box.innerHTML = `
+    <div class="stat">Time: <span>${data.processing_time_ms}ms</span></div>
+    <div class="stat">Products ranked: <span>${data.ads.length}</span></div>
+    <div class="stat">Text analyzed: <span>${data.text_length} chars</span></div>
+    <div class="stat">Keywords found:</div>
+    <div style="margin-top:6px">
+      ${data.extracted_keywords.map(k => `<span class="keyword">${k}</span>`).join('')}
+    </div>
+    <div class="stat" style="margin-top:8px">Top categories: <span>${data.categories_found.join(', ')}</span></div>
+  `
+}
+
+// ─── MAIN: Run contextual ad engine on page load ───────────────────────────
+async function runContextualEngine() {
+  try {
+    const pageText = extractPageText()
+    console.log('[SemanticAds] Page text extracted:', pageText.length, 'chars')
+    console.log('[SemanticAds] Sending to NLP pipeline...')
+
+    const response = await fetch(`${API_BASE}/api/recommend`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: pageText, top_k: 15 })
+    })
+
+    if (!response.ok) throw new Error('API error: ' + response.status)
+
+    const data = await response.json()
+    console.log('[SemanticAds] Got', data.ads.length, 'ads in', data.processing_time_ms, 'ms')
+    console.log('[SemanticAds] Keywords:', data.extracted_keywords)
+
+    // Inject ads into all placements
+    renderBanner(data.ads)
+    renderSidebar(data.ads)
+    renderInlineAds(data.ads, 'inline-ad-1', 3, 2)
+    renderInlineAds(data.ads, 'inline-ad-2', 5, 2)
+    renderAnalysisBox(data)
+
+    console.log('[SemanticAds] ✅ All ad placements filled successfully')
+
+  } catch (err) {
+    console.error('[SemanticAds] Error:', err)
+    document.getElementById('banner-ad').innerHTML = '<span style="color:#666;font-size:13px;font-family:sans-serif">Ad network unavailable</span>'
+    document.getElementById('sidebar-ads').innerHTML = '<div style="padding:16px;font-size:13px;color:#9CA3AF;font-family:sans-serif">Ads unavailable</div>'
+    document.getElementById('analysis-content').innerHTML = '<span style="color:#EF4444">Backend offline — run python main.py</span>'
+  }
+}
+
+// Run when page loads
+window.addEventListener('load', runContextualEngine)
+</script>
+</body>
+</html>
